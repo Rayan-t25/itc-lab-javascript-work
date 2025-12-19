@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Hello World.</h1>
+    <h3>Welcome to Javascript</h3>
+    <p id="intro">
+        A computer Science portal for greeks.
+    </p>
+    <p>
+        This example illustrates the <b>getElementById</b> method.
+    </p>
+    <p id="demo"></p>
+
+    <button id="btn">Show Paragraph</button>
+    <script>
+        // alert('Js is working')
+        console.log("JS is working in Console Log");
+        const btn = document.getElementById('btn');
+        btn.addEventListener('click', () => {
+            alert('U clicked a button')
+            const element = document.getElementById("intro");
+            document.getElementById("demo").innerHTML =
+                "GreeksforGreeks introduction is:" + element.innerHTML;
+        });
+    </script>
+</body>
+
+</html>
